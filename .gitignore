@@ -1,0 +1,22 @@
+# Ambientes virtuais
+venv/
+env/
+ENV/
+
+# Cache do Python
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Variáveis de ambiente (Segurança!)
+.env
+
+# Pastas de IDEs (opcional)
+.vscode/
+.idea/
+
+# Distribuição / Pacotes
+dist/
+build/
+*.egg-info/
